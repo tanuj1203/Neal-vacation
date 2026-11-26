@@ -263,7 +263,20 @@ const PACKAGES = [
     visa: 'Not Required',
     accommodation: 'Comfortable Deluxe Hotels',
     pdf: '/packages/Chardham Yatra From Haridwar 10d9n.pdf'
-  }
+  },
+  {
+    id: 'pkg-naskik-snan',
+    name: 'Nasik-Snan',
+    category: 'family',
+    duration: '3 Days / 2 Nights',
+    price: 51705,
+    rating: '4.8',
+    img: 'https://images.unsplash.com/photo-1694667509674-676629c9d069?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3Dttps://srmholidays.in/wp-content/uploads/2021/03/Chardham_yatra-Package-From-Haridwar_Taxi_service.jpg',
+    highlights: ['10 Days Guided Tour', 'Ganga Aarti at Haridwar', 'All Four Dhams Covered'],
+    visa: 'Not Required',
+    accommodation: 'Comfortable Deluxe Hotels',
+    pdf: 'packages/Nashik_Snan_Package_Final_v2.pdf'
+  },
 ];
 
 const SERVICES = [
